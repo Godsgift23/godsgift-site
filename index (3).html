@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Godsgift Ambrose | Learning AI and machine learning</title>
+  <meta name="description" content="Godsgift Ambrose is a beginner in AI and machine learning, learning in public through small projects.">
+  <meta property="og:title" content="Godsgift Ambrose">
+  <meta property="og:description" content="Learning AI and machine learning, one project at a time.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="brand" href="#home">Godsgift Ambrose</a>
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu">☰</button>
+      <ul class="menu" id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#focus">Focus</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap" id="home">
+      <div>
+        <h1>Learning AI, one project at a time.</h1>
+        <p class="lead">I’m Godsgift, a beginner in AI and machine learning, sharing what I build and what I learn.</p>
+        <a class="button" href="#projects">See my projects</a>
+      </div>
+      <!-- Swap for your photo, e.g. ./assets/photo.jpg, and update the alt text -->
+      <img src="./assets/hero.svg" alt="Scatter of data points split by a line" width="400" height="320">
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section wrap" id="about">
+      <h2>About me</h2>
+      <p>I’m at the start of my AI and machine learning journey. I learn best by building small things, getting stuck, and working out why. This site keeps track of that progress.</p>
+    </section>
+
+    <!-- FOCUS -->
+    <section class="section wrap" id="focus">
+      <h2>What I’m focusing on</h2>
+      <div class="grid">
+        <article class="card"><span aria-hidden="true">📊</span><h3>Exploring data</h3><p>Inspecting and cleaning datasets before modelling.</p></article>
+        <article class="card"><span aria-hidden="true">🧠</span><h3>Machine learning basics</h3><p>Learning how models learn and how to test them fairly.</p></article>
+        <article class="card"><span aria-hidden="true">🛠️</span><h3>Building in public</h3><p>Putting my work on GitHub, rough edges included.</p></article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section wrap" id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Titanic survival analysis</h3>
+          <p>Exploring passenger data in Google Colab. In progress.</p>
+          <a href="https://github.com/YOUR-USERNAME/YOUR-REPO">View code</a>
+        </article>
+        <article class="card">
+          <h3>Loan default predictor</h3>
+          <p>A machine learning project on predicting loan default.</p>
+          <a href="https://github.com/Godsgift23/loan-default-predictor">View code</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section wrap" id="contact">
+      <h2>Say hello</h2>
+      <!-- Replace YOUR_FORM_ID (Formspree) and data-email (mailto fallback) -->
+      <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-email="you@example.com">
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button class="button" type="submit">Send message</button>
+        <p class="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <ul>
+      <li><a href="https://github.com/Godsgift23">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/giftambrose">LinkedIn</a></li>
+      <li><a href="https://x.com/Gift_ella18">X</a></li>
+    </ul>
+    <p>© <span id="year">2026</span> Godsgift Ambrose</p>
+  </footer>
+</body>
+</html>
